@@ -17,8 +17,8 @@
     "agent-skills"
   ],
   "skills": [
-    "./okf-consume/SKILL.md",
-    "./okf-generate/SKILL.md"
+    "./okf-consume",
+    "./okf-generate"
   ],
   "interface": {
     "displayName": "Open Knowledge Format",
