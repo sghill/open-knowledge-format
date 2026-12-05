@@ -94,7 +94,14 @@ def test_manifests_make_the_skills_dir_the_plugin_root():
     assert claude_entry["source"] == "./skills"
     assert codex_entry["source"] == {"source": "local", "path": "./skills"}
     assert claude_plugin["skills"] == "./"
-    assert codex_plugin["skills"] == "./"
+    assert codex_plugin["skills"] == [
+        "./okf-consume/SKILL.md",
+        "./okf-generate/SKILL.md",
+    ]
+    assert all(
+        (SKILLS / path.removeprefix("./")).is_file()
+        for path in codex_plugin["skills"]
+    )
 
 
 # ---- skill folders -----------------------------------------------------------

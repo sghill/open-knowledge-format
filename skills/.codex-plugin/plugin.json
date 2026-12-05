@@ -16,7 +16,10 @@
     "metadata",
     "agent-skills"
   ],
-  "skills": "./",
+  "skills": [
+    "./okf-consume/SKILL.md",
+    "./okf-generate/SKILL.md"
+  ],
   "interface": {
     "displayName": "Open Knowledge Format",
     "shortDescription": "Write and read OKF knowledge bundles",
